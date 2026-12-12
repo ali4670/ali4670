@@ -54,11 +54,11 @@ An MCP server for job-application assistance (resume/job fit analysis, tailored 
 **Why it matters:** designed to use all MCP primitives (Tools, Resources, Prompts) in one real project.  
 **Stack:** Python, MCP, uv
 
-## Skills
+## My Stack
 
 - **Languages:** Python, JavaScript, TypeScript, PHP, SQL
-- **AI / Tooling:** MCP (Model Context Protocol), LLM tool integration, prompt/workflow design
-- **Frontend:** React, Next.js, Vite, Tailwind CSS, GSAP, Three.js
+- **AI / Tooling:** MCP (Model Context Protocol), LLM tool integration, prompt & workflow design
+- **Frontend:** React, Next.js, Vite, TanStack Start, Tailwind CSS, GSAP, Three.js
 - **Backend:** Laravel, REST APIs, SMTP integrations
 - **Tools:** Git/GitHub, uv, Linux/Windows, Netlify/Vercel
 
