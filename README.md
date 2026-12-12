@@ -1,5 +1,7 @@
 # Ali Ahmed Sabry El-hawashy
 
+![Project banner](./assets/banner.svg)
+
 Software developer focused on building practical AI-powered tools, MCP servers, and modern web products.
 
 - I build **real MCP servers** (Python) that connect AI clients to real services (GitHub API, SMTP/email).
